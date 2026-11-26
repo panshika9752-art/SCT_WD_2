@@ -1,0 +1,178 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fce4ec, #eadcff, #e0e7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #514064;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+.top-icon {
+    font-size: 38px;
+    color: #a77bd3;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #78549d;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #987cae;
+    font-size: 14px;
+    margin: 8px 0 28px;
+}
+
+.stopwatch-card {
+    background: rgba(255, 255, 255, 0.65);
+    padding: 35px 25px;
+    border-radius: 28px;
+    box-shadow: 0 12px 35px rgba(126, 91, 158, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.timer-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.timer {
+    font-size: 48px;
+    font-weight: 700;
+    color: #8056a7;
+    letter-spacing: 3px;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #ad92c1;
+    margin-top: 8px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#startBtn {
+    background: #a77bd3;
+    color: white;
+}
+
+#pauseBtn {
+    background: #f5c4d8;
+    color: #814d70;
+}
+
+#resetBtn {
+    background: #e3d2f5;
+    color: #74518f;
+}
+
+#lapBtn {
+    background: #d4dafa;
+    color: #596b9c;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(126, 91, 158, 0.2);
+}
+
+.lap-card {
+    background: rgba(255, 255, 255, 0.55);
+    margin-top: 22px;
+    padding: 22px;
+    border-radius: 22px;
+    text-align: left;
+    box-shadow: 0 8px 25px rgba(126, 91, 158, 0.1);
+}
+
+.lap-card h2 {
+    color: #8056a7;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+#laps {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+#laps li {
+    background: #f6edfb;
+    padding: 11px 15px;
+    border-radius: 12px;
+    margin-bottom: 9px;
+    font-size: 13px;
+    color: #76568f;
+    display: flex;
+    justify-content: space-between;
+}
+
+#laps .empty-message {
+    justify-content: center;
+    color: #a58ab9;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #9b80b1;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .timer {
+        font-size: 36px;
+    }
+
+    .stopwatch-card {
+        padding: 28px 15px;
+    }
+
+    button {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+}
